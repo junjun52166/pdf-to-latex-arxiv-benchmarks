@@ -4,6 +4,11 @@ Open, reproducible benchmark samples showing real academic PDF-to-LaTeX conversi
 
 > Built and maintained by **[PDFtoLaTeXLab](https://pdftolatexlab.com)** — an academic [PDF to LaTeX converter](https://pdftolatexlab.com) with free 2-page compiled previews, Overleaf-ready `.zip` export (`main.tex` + `images/`), and one-time page packs starting at $4.99 (zero subscriptions).
 
+## 60-Second End-to-End Video Walkthrough (Overleaf `pdfLaTeX`, 0 Errors)
+
+- **Full 60s 1080p Demo (DDPM + ResNet + Overleaf `.zip` Upload)**: [Watch on YouTube — PDF to LaTeX → Overleaf (.zip + Figures, 0 Errors)](https://www.youtube.com/watch?v=787xeF4P7QE)
+- **29s Quick Summary (Shorts)**: [Watch on YouTube Shorts](https://youtube.com/shorts/WoJNzuA9G5Y)
+
 ## Why This Benchmark Exists
 
 Most PDF-to-LaTeX demos only show raw `.tex` snippets that fail to compile when pasted into Overleaf because of:
