@@ -2,7 +2,8 @@
 
 Open, reproducible benchmark samples showing real academic PDF-to-LaTeX conversions compiled cleanly with **TeX Live 2025 `pdfLaTeX`** (Overleaf's default compiler) and **Tectonic 0.17.0** — including multi-line variational equations, two-column layouts, tables, and automatically cropped figures (`images/`).
 
-> Built and maintained by **[PDFtoLaTeXLab](https://pdftolatexlab.com)** — an academic [PDF to LaTeX converter](https://pdftolatexlab.com) with free 2-page compiled previews, Overleaf-ready `.zip` export (`main.tex` + `images/`), and one-time page packs starting at $4.99 (zero subscriptions).
+> Built and maintained by **[PDFtoLaTeXLab](https://pdftolatexlab.com)** — an academic [PDF to LaTeX converter](https://pdftolatexlab.com) with free 2-page compiled previews, Overleaf-ready `.zip` export (`main.tex` + `images/`), and one-time page packs starting at $4.99 (zero subscriptions).  
+> **Developers & AI Agents:** Need a batch REST API or MCP server (Cursor / Claude Code / Overleaf workflows)? See [Early Access below](#rest-api--mcp-server-early-access) or open an Issue.
 
 ## 60-Second End-to-End Video Walkthrough (Overleaf `pdfLaTeX`, 0 Errors)
 
@@ -79,3 +80,11 @@ All 10 classic ML/math arXiv papers compiled to valid PDFs (`10/10 = 100%`) usin
 - **[PDF to LaTeX Converter](https://pdftolatexlab.com)** — Upload any PDF up to 50 pages, preview the first 2 compiled pages free without signing up, and export Overleaf-ready `.zip` archives.
 - **[LaTeX to Word Converter (.tex → .docx)](https://pdftolatexlab.com/latex-to-word)** — Convert `.tex` manuscripts into clean editable Microsoft Word files online.
 - **[LaTeX to PDF Compiler Online](https://pdftolatexlab.com/latex-to-pdf)** — Compile `.tex` code into a typeset PDF in seconds with zero TeX Live installation.
+
+---
+
+## REST API & MCP Server (Early Access)
+
+We are evaluating a **batch REST API** and an **MCP Server** (for Cursor, Claude Code, and automated academic paper pipelines) backed by the same sandboxed `pdfLaTeX` / Tectonic verification container.
+
+- **Interested in early access or batch conversion?** Open a GitHub Issue describing your workflow (e.g., arXiv batch conversion, Cursor/Claude MCP, volume/month) or email `support@pdftolatexlab.com` with subject `API / MCP Early Access`.
